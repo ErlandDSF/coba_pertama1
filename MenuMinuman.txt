@@ -2,3 +2,4 @@ Menu Minuman :
 Es Teh
 Kopi
 Es Jeruk
+Es Susu
